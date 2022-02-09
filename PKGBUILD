@@ -32,7 +32,6 @@ source=("https://www.kernel.org/pub/linux/kernel/v5.x/linux-${_basekernel}.tar.x
         # Lenovo + AMD
 #        '0201-lenovo-wmi2.patch'
         # Bootsplash
-        '0301-enable_legacy_hardware_acceleration.patch'
         '0401-bootsplash.patch'
         '0402-bootsplash.patch'
         '0403-bootsplash.patch'
@@ -54,7 +53,6 @@ sha256sums=('027d7e8988bb69ac12ee92406c3be1fe13f990b1ca2249e226225cd1573308bb'
             'f0eaa81deb5428c41d2f0b09e79a2860931e4a48a368e965172150a20fa2fa62'
             '7823d7488f42bc4ed7dfae6d1014dbde679d8b862c9a3697a39ba0dae5918978'
             '5e804e1f241ce542f3f0e83d274ede6aa4b0539e510fb9376f8106e8732ce69b'
-            '652e261e04e9af122c9bc4b477027574290e8dfbc31bb8fefdd5ba131db22374'
             '59202940d4f12bad23c194a530edc900e066866c9945e39748484a6545af96de'
             'e096b127a5208f56d368d2cb938933454d7200d70c86b763aa22c38e0ddb8717'
             '8c1c880f2caa9c7ae43281a35410203887ea8eae750fe8d360d0c8bf80fcc6e0'
