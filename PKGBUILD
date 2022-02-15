@@ -5,7 +5,7 @@
 # Thomas Baechler <thomas@archlinux.org>
 
 pkgver=5.16.9
-pkgrel=1
+pkgrel=2
 _basekernel=5.16
 _basever=${_basekernel//.}
 pkgbase=linux${_basever}
