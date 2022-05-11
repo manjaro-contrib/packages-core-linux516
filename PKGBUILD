@@ -5,7 +5,7 @@
 # Thomas Baechler <thomas@archlinux.org>
 
 pkgver=5.16.20
-pkgrel=2
+pkgrel=3
 _basekernel=5.16
 _basever=${_basekernel//.}
 pkgbase=linux${_basever}
@@ -55,7 +55,7 @@ source=("https://www.kernel.org/pub/linux/kernel/v5.x/linux-${_basekernel}.tar.x
         '0413-bootsplash.gitpatch')
 sha256sums=('027d7e8988bb69ac12ee92406c3be1fe13f990b1ca2249e226225cd1573308bb'
             '619cd0e39db62b581107cd71dbc1fc52654f94d4306fd02e806ab599f06d0cd8'
-            '67ea8810d3e58c1b661ff1372886aa8b560f97938ff62a3d12a6ff60784aeccf'
+            'dc2a025cc3eae8044db4cf57caa0e64447d8566d7ce70f67969f5e3ec09c9717'
             '986f8d802f37b72a54256f0ab84da83cb229388d58c0b6750f7c770818a18421'
             'b89188b1bc3516d54965dd36def6a2af3d81379e53ff7e527bbd91f77c6f191b'
             'adfabecb2e23cfaebe1d493a54119a967a97930dac677e20f26d4bcaa1b80f3c'
